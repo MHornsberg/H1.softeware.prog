@@ -1,0 +1,10 @@
+﻿# .NET build files
+**/bin/
+**/obj/
+
+# Backup files
+*.bak
+
+# Visual Studio
+.vs/
+*.user
