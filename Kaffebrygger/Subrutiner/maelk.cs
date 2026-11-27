@@ -10,27 +10,21 @@ partial class Program
             _ = int.TryParse(Valg, out int parsedValg);
 
             if (parsedValg >= 1 && parsedValg <= 4)
-                return parsedValg;
-
-            else
             {
-                Console.WriteLine("Ugyldigt Valg");
+                switch (parsedValg)
+                {
+                    case 1:
+                        return 15;
+                    case 2:
+                        return 20;
+                    case 3:
+                        return 25;
+                    case 4:
+                        return 30;
+                }
             }
+            Console.WriteLine("Ugyldigt Valg");
         }
     }
 }
-switch (Maelk) 
-{
-  case 1:
-    Console.WriteLine("1. 15mL");
-    break;
-  case 2:
-    Console.WriteLine("2. 20mL");
-    break;
-  case 3:
-    Console.WriteLine("3. 25mL");
-    break;
-  case 4:
-    Console.WriteLine("4. 30mL");
-    break;
-}
+
