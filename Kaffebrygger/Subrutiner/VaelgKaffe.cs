@@ -5,10 +5,16 @@ partial class Program
         Console.WriteLine("1. Alm. kaffe\n2. Espresso\n3. Café latte\n4. Macchiato");
         while (true)
         {
-            Console.Write("Vælg kaffe: ");
-            if (int.TryParse(Console.ReadLine(), out int valg) && valg >= 1 && valg <= 4)
-                return valg;
-            Console.WriteLine("Ugyldigt valg");
+            string Valg = (Console.ReadLine() ?? "").Trim();
+            _ = int.TryParse(Valg, out int parsedValg);
+
+            if (parsedValg >= 1 && parsedValg <= 4)
+                return parsedValg;
+
+            else
+            {
+                Console.WriteLine("Ugyldigt Valg");
+            }
         }
     }
 }
