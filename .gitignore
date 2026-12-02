@@ -8,3 +8,12 @@
 # Visual Studio
 .vs/
 *.user
+
+.fake
+
+# Draw.io temporary and backup files
+*.bkp
+*.dtmp
+
+# Accidental terminal file
+/h origin main
