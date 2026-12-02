@@ -4,3 +4,10 @@
 
 # Te Brygning med flow diagram
 # Kaffe Brygning (udvidet) med flow diagram
+
+
+der ligger Code Challange (Banksystem) med følgende 
+STEP1
+STEP2
+STEP3
+STEP4 - Under udvikling
