@@ -89,7 +89,7 @@ namespace Banksystem
             {
                 Console.WriteLine("\nVælg en handling:");
                 Console.WriteLine("1. Indsæt et beløb");
-                Console.WriteLine("2. Hæv penge");
+                Console.WriteLine("2. Hæv et beløb");
                 Console.WriteLine("3. Vis kontooversigten");
                 Console.WriteLine("4. Afslut");
                 Console.Write("Vælg: ");
