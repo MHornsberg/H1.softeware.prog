@@ -167,8 +167,19 @@
                             
                         case "3": // Slet bruger
                             break;
-                        case "4": // Vis bruger
+                        case "4": // Vis bruger)
+                            Console.WriteLine("Vis bruger aktiveret");
+                            int userIndex = 0;
+                            Console.WriteLine($"Antal brugere: {users.Length}");
+                                while (userIndex < users.Length)
+                            {
+                                Console.WriteLine($"Brugernavn: {users[userIndex].Username}");
+                                Console.WriteLine($"Admin: {users[userIndex].IsAdmin}");
+                                Console.WriteLine($"Konto: {users[userIndex].Accounts.Count}");
+                                    userIndex++;
+                            }
                             break;
+
                         case "5": // opret Konti
                             break;
                         case "6": // Redigere Konti
@@ -176,6 +187,8 @@
                         case "7": // Slet Konti
                             break;
                         case "8": // Vis Konti
+                            break;
+                        case "0": // Skift mellem bruger
                             break;
                         case "9":
                             Console.WriteLine("På gensyn. Farvel!");
